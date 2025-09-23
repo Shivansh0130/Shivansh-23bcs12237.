@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+textarea {
+  width: 100%;
+  max-width: 600px;
+  height: 150px;
+  font-size: 1rem;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.counter {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #333;
+}
